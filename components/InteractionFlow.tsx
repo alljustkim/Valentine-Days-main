@@ -188,7 +188,7 @@ const TicTacToeStep = ({ onComplete }: { onComplete: () => void }) => {
             setMessage("You Win");
             setTimeout(() => onComplete(), 3500); // Increased timeout to wait for staggered animation
         } else if (winner === 'O' || winner === 'draw') {
-            setMessage(winner === 'draw' ? "Series! Try again, okay? ❤️" : "Almost! Once again...");
+            setMessage(winner === 'draw' ? "Malika! Try again, okay? ❤️" : "Almost! Once again...");
             setTimeout(() => {
                 setBoard(Array(9).fill(null));
                 setWinner(null);
